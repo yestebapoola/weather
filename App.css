@@ -1,0 +1,58 @@
+.app {
+  text-align: center;
+  margin-top: 30px;
+  font-family: Arial, sans-serif;
+}
+
+/* Input & Button */
+input {
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 16px;
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+/* Weather Card */
+.card {
+  margin: 25px auto;
+  padding: 20px;
+  width: 330px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  color: white;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* City name */
+.card h2 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+/* Date */
+.date {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 15px;
+}
+
+/* AQI color blocks */
+.aqi {
+  padding: 6px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.aqi-1 { background: #2ecc71; } /* Good */
+.aqi-2 { background: #f1c40f; } /* Fair */
+.aqi-3 { background: #e67e22; } /* Moderate */
+.aqi-4 { background: #e74c3c; } /* Poor */
+.aqi-5 { background: #8e44ad; } /* Very Poor */
+
+
